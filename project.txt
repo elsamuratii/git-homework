@@ -3,3 +3,11 @@ changes in code during software development. It allows developers
 to save different versions of their work, collaborate with others, and manage 
 project history efficiently. With Git, multiple people can work on the same project at 
 the same time without overwriting each other’s changes, making it an essential tool in modern software development.
+
+Basic Git Commands
+git init – Start a new Git repository in your project.
+git clone – Copy an existing repository from a remote server.
+git add – Stage files or changes for commit.
+git commit – Save staged changes with a descriptive message.
+git push – Send your commits to a remote repository.
+git pull – Fetch and merge changes from a remote repository.
